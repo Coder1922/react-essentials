@@ -1,0 +1,77 @@
+==============================================================================
+GROUP 7 — JOB-WISE VACANCY & CANDIDATE RANKING REPORT
+Generated: 2026-12-07 00:59:25 | Total Open Jobs: 12
+==============================================================================
+
+[JOB-101] Python Backend Engineer @ AetherCloud Systems (Bengaluru, India)
+  Criteria   : Bachelor+ | 2.0+ yrs | Salary: 700000 - 1100000
+  Skills     : Flask; Git; Python; REST API; SQL
+  Pipeline   : Applied=2 | Eligible Pool=5
+  Top Match  : Aarav Sharma (100.0%)
+------------------------------------------------------------------------------
+[JOB-102] Data Analytics Specialist @ PulseMetrics Analytics (Hyderabad, India)
+  Criteria   : Bachelor+ | 1.5+ yrs | Salary: 800000 - 1250000
+  Skills     : Data Visualization; NumPy; Pandas; Python; SQL
+  Pipeline   : Applied=1 | Eligible Pool=6
+  Top Match  : Sneha Kulkarni (100.0%)
+------------------------------------------------------------------------------
+[JOB-103] Applied ML Engineer @ DeepVector Labs (Pune, India)
+  Criteria   : Master+ | 3.0+ yrs | Salary: 1200000 - 1800000
+  Skills     : Machine Learning; NLP; NumPy; Pandas; Python; Scikit-Learn
+  Pipeline   : Applied=2 | Eligible Pool=2
+  Top Match  : Priya Nair (100.0%)
+------------------------------------------------------------------------------
+[JOB-104] Frontend Web Developer @ NovaGrid Interactive (Remote)
+  Criteria   : Bachelor+ | 1.0+ yrs | Salary: 550000 - 900000
+  Skills     : CSS; Git; HTML; JavaScript; REST API
+  Pipeline   : Applied=1 | Eligible Pool=3
+  Top Match  : Rohan Verma (100.0%)
+------------------------------------------------------------------------------
+[JOB-105] Full Stack Data Developer @ PulseMetrics Analytics (Hyderabad, India)
+  Criteria   : Bachelor+ | 2.0+ yrs | Salary: 900000 - 1400000
+  Skills     : CSS; Flask; HTML; JavaScript; Pandas; Python; SQL
+  Pipeline   : Applied=0 | Eligible Pool=5
+  Top Match  : Aarav Sharma (70.0%)
+------------------------------------------------------------------------------
+[WEB-101] Junior Python Backend Developer @ AetherCloud Systems (Bengaluru, India)
+  Criteria   : Bachelor+ | 1.0+ yrs | Salary: 650000 - 950000
+  Skills     : Flask; Git; Python; REST API; SQL
+  Pipeline   : Applied=0 | Eligible Pool=6
+  Top Match  : Aarav Sharma (100.0%)
+------------------------------------------------------------------------------
+[WEB-102] Data & Skill Analytics Engineer @ PulseMetrics Analytics (Hyderabad, India)
+  Criteria   : Bachelor+ | 2.0+ yrs | Salary: 850000 - 1300000
+  Skills     : Data Visualization; NumPy; Pandas; Python; SQL
+  Pipeline   : Applied=0 | Eligible Pool=5
+  Top Match  : Sneha Kulkarni (100.0%)
+------------------------------------------------------------------------------
+[WEB-103] Machine Learning Associate @ DeepVector Labs (Pune, India)
+  Criteria   : Master+ | 3.0+ yrs | Salary: 1100000 - 1650000
+  Skills     : Machine Learning; NLP; NumPy; Pandas; Python; Scikit-Learn
+  Pipeline   : Applied=0 | Eligible Pool=2
+  Top Match  : Priya Nair (100.0%)
+------------------------------------------------------------------------------
+[WEB-104] Frontend UI & Web Engineer @ NovaGrid Interactive (Remote)
+  Criteria   : Bachelor+ | 1.0+ yrs | Salary: 550000 - 850000
+  Skills     : CSS; Git; HTML; JavaScript; REST API
+  Pipeline   : Applied=0 | Eligible Pool=3
+  Top Match  : Rohan Verma (100.0%)
+------------------------------------------------------------------------------
+[CLD-201] Cloud DevOps & Python Engineer @ StratosEdge Technologies (Bengaluru, India)
+  Criteria   : Bachelor+ | 2.0+ yrs | Salary: 900000 - 1450000
+  Skills     : Docker; Git; Kubernetes; Python; REST API
+  Pipeline   : Applied=0 | Eligible Pool=5
+  Top Match  : Aarav Sharma (86.0%)
+------------------------------------------------------------------------------
+[CLD-202] NLP & Talent Intelligence Analyst @ LexiCore AI (Chennai, India)
+  Criteria   : Master+ | 2.5+ yrs | Salary: 1000000 - 1550000
+  Skills     : NLP; Pandas; Python; SQL; Scikit-Learn
+  Pipeline   : Applied=0 | Eligible Pool=3
+  Top Match  : Priya Nair (100.0%)
+------------------------------------------------------------------------------
+[CLD-203] BI & Workforce Reporting Specialist @ Quantis Insights (Remote)
+  Criteria   : Bachelor+ | 1.5+ yrs | Salary: 700000 - 1050000
+  Skills     : Data Visualization; Excel; NumPy; Pandas; SQL
+  Pipeline   : Applied=0 | Eligible Pool=5
+  Top Match  : Sneha Kulkarni (86.0%)
+------------------------------------------------------------------------------

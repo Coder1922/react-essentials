@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Group 7 — Recruitment &amp; Skill Analytics System</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="bg-orb orb-1"></div>
+  <div class="bg-orb orb-2"></div>
+
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-badge">G7</div>
+        <div>
+          <h1>Recruitment &amp; Skill Analytics</h1>
+          <p class="subtitle">CA5 Mini Project · Modular Python, DS&amp;A, Regex, BeautifulSoup, Pandas &amp; NumPy</p>
+        </div>
+      </div>
+      <div class="topbar-actions">
+        <span id="engine-badge" class="status-pill">Connecting...</span>
+        <button id="btn-undo-top" class="btn btn-ghost" title="Undo last profile edit or status change (LIFO Stack)">
+          ↺ Undo (<span id="undo-count">0</span>)
+        </button>
+      </div>
+    </header>
+
+    <nav class="nav-tabs" role="tablist">
+      <button class="tab-btn active" data-tab="overview">Overview &amp; Analytics</button>
+      <button class="tab-btn" data-tab="applicants">Applicants &amp; Regex Parser</button>
+      <button class="tab-btn" data-tab="jobs">Jobs, Employers &amp; Portals</button>
+      <button class="tab-btn" data-tab="matching">Matching &amp; Priority Queue</button>
+      <button class="tab-btn" data-tab="pipeline">Queue, Undo &amp; Reports</button>
+    </nav>
+
+    <main class="content">
+      <!-- TAB 1: OVERVIEW & ANALYTICS -->
+      <section id="tab-overview" class="tab-panel active">
+        <div class="kpi-grid">
+          <article class="kpi-card">
+            <span class="kpi-label">Total Applicants</span>
+            <strong id="kpi-applicants" class="kpi-value">0</strong>
+            <span class="kpi-meta">HashRegistry O(1) Lookup</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Open Job Vacancies</span>
+            <strong id="kpi-jobs" class="kpi-value">0</strong>
+            <span class="kpi-meta" id="kpi-employers-meta">0 Partner Employers</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Applicant : Job Ratio</span>
+            <strong id="kpi-ratio" class="kpi-value">0.0</strong>
+            <span class="kpi-meta">Pandas Aggregated Supply</span>
+          </article>
+          <article class="kpi-card">
+            <span class="kpi-label">Avg Match Score</span>
+            <strong id="kpi-avg-match" class="kpi-value">0%</strong>
+            <span class="kpi-meta">Set Intersection Engine</span>
+          </article>
+        </div>
+
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <h2>Top In-Demand Skills vs. Supply</h2>
+              <span class="tag">Pandas value_counts()</span>
+            </div>
+            <div id="skills-chart" class="bars-container"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>Salary &amp; Workforce Statistics</h2>
+              <span class="tag">NumPy Stats</span>
+            </div>
+            <div id="numpy-stats-grid" class="stats-grid"></div>
+            <div class="divider"></div>
+            <h3 class="subhead">Qualification Distribution</h3>
+            <div id="qualification-bars" class="mini-bars"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: APPLICANTS & REGEX PARSER -->
+      <section id="tab-applicants" class="tab-panel">
+        <div class="grid-2-asym">
+          <div class="card">
+            <div class="card-head">
+              <h2>Regex Resume Parser</h2>
+              <span class="tag">re Module</span>
+            </div>
+            <p class="muted">Paste raw resume text or load a sample <code>.txt</code> resume to extract email, phone, experience, education, and skills.</p>
+            <div class="sample-row">
+              <button type="button" class="btn btn-xs sample-resume-btn" data-index="0">Sample: Aarav</button>
+              <button type="button" class="btn btn-xs sample-resume-btn" data-index="1">Sample: Priya</button>
+              <button type="button" class="btn btn-xs sample-resume-btn" data-index="2">Sample: Rohan</button>
+            </div>
+            <textarea id="resume-input" rows="7" placeholder="Paste resume text here..."></textarea>
+            <button id="btn-parse-resume" class="btn btn-primary full-width">Extract Fields with Regex</button>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2 id="applicant-form-title">Register / Edit Applicant</h2>
+              <span class="tag">Set Skills + Undo Stack</span>
+            </div>
+            <form id="applicant-form" class="form-grid">
+              <input type="hidden" id="app-edit-id" value="" />
+              <label>Full Name <input id="app-name" required placeholder="e.g. Aarav Sharma" /></label>
+              <label>Email <input id="app-email" type="email" required placeholder="name@domain.com" /></label>
+              <label>Phone <input id="app-phone" required placeholder="+91 98765-43210" /></label>
+              <label>Education
+                <select id="app-education">
+                  <option value="Diploma">Diploma</option>
+                  <option value="Bachelor" selected>Bachelor</option>
+                  <option value="Master">Master</option>
+                  <option value="PhD">PhD</option>
+                </select>
+              </label>
+              <label>Experience (Years) <input id="app-exp" type="number" step="0.5" min="0" value="2" /></label>
+              <label>Expected Salary <input id="app-salary" type="number" step="10000" min="0" value="800000" /></label>
+              <label class="span-2">Skills (comma-separated) <input id="app-skills" placeholder="Python, Flask, Pandas, SQL" /></label>
+              <div class="span-2 form-actions">
+                <button type="submit" class="btn btn-primary">Save Applicant</button>
+                <button type="button" id="btn-cancel-edit" class="btn btn-ghost hidden">Cancel Edit</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Registered Applicants</h2>
+            <input id="applicant-search" class="search-input" placeholder="Filter by name or skill..." />
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>ID</th><th>Name</th><th>Contact</th><th>Education</th><th>Exp</th><th>Expected</th><th>Skills (Set)</th><th>Action</th>
+                </tr>
+              </thead>
+              <tbody id="applicants-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: JOBS, EMPLOYERS & MULTI-PORTAL SCRAPER -->
+      <section id="tab-jobs" class="tab-panel">
+        <div class="subnav">
+          <button class="subtab-btn active" data-subtab="vacancies">Job Vacancies (<span id="count-jobs-badge">0</span>)</button>
+          <button class="subtab-btn" data-subtab="employers">Employers (<span id="count-emp-badge">0</span>)</button>
+          <button class="subtab-btn" data-subtab="scraper">Multi-Portal Scraper</button>
+        </div>
+
+        <!-- Sub-view 3A: Vacancies -->
+        <div id="subtab-vacancies" class="subpanel active">
+          <div class="card">
+            <div class="card-head">
+              <h2>Post New Job Vacancy</h2>
+              <span class="tag">JobVacancy Entity</span>
+            </div>
+            <form id="job-form" class="form-grid">
+              <label>Job Title <input id="job-title" required placeholder="Python Data Engineer" /></label>
+              <label>Employer
+                <select id="job-employer-select"></select>
+              </label>
+              <label>Min Education
+                <select id="job-edu">
+                  <option value="Diploma">Diploma</option>
+                  <option value="Bachelor" selected>Bachelor</option>
+                  <option value="Master">Master</option>
+                  <option value="PhD">PhD</option>
+                </select>
+              </label>
+              <label>Min Exp (Yrs) <input id="job-exp" type="number" step="0.5" min="0" value="1" /></label>
+              <label>Min Salary <input id="job-sal-min" type="number" step="10000" value="600000" /></label>
+              <label>Max Salary <input id="job-sal-max" type="number" step="10000" value="1000000" /></label>
+              <label>Location <input id="job-location" value="Bengaluru, India" /></label>
+              <label>Required Skills <input id="job-skills" required placeholder="Python, Pandas, SQL, Git" /></label>
+              <label class="span-2">Job Description <input id="job-desc" placeholder="Core responsibilities and tech stack..." /></label>
+              <div class="span-2">
+                <button type="submit" class="btn btn-primary">Add Job Vacancy</button>
+              </div>
+            </form>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>Active Job Vacancies</h2>
+              <input id="job-search" class="search-input" placeholder="Search title, company, or skill..." />
+            </div>
+            <div id="jobs-grid" class="jobs-grid"></div>
+          </div>
+        </div>
+
+        <!-- Sub-view 3B: Employers -->
+        <div id="subtab-employers" class="subpanel">
+          <div class="grid-2-asym">
+            <div class="card">
+              <div class="card-head">
+                <h2 id="emp-form-title">Register / Edit Employer</h2>
+                <span class="tag">Employer Entity</span>
+              </div>
+              <form id="employer-form" class="form-grid">
+                <input type="hidden" id="emp-edit-id" value="" />
+                <label class="span-2">Company Name <input id="emp-name" required placeholder="e.g. StratosEdge Technologies" /></label>
+                <label>Industry <input id="emp-industry" value="Technology" required /></label>
+                <label>Location <input id="emp-location" value="Bengaluru, India" required /></label>
+                <label class="span-2">Contact Email <input id="emp-email" type="email" placeholder="careers@company.com" /></label>
+                <div class="span-2 form-actions">
+                  <button type="submit" class="btn btn-primary">Save Employer</button>
+                  <button type="button" id="btn-cancel-emp-edit" class="btn btn-ghost hidden">Cancel Edit</button>
+                </div>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card-head">
+                <h2>Partner Employers</h2>
+                <span class="tag">HashRegistry</span>
+              </div>
+              <div class="table-wrap">
+                <table>
+                  <thead>
+                    <tr>
+                      <th>ID</th><th>Company</th><th>Industry</th><th>Location</th><th>Contact</th><th>Action</th>
+                    </tr>
+                  </thead>
+                  <tbody id="employers-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sub-view 3C: Multi-Portal Scraper -->
+        <div id="subtab-scraper" class="subpanel">
+          <div class="card">
+            <div class="card-head">
+              <h2>Multi-Portal Job Scraper</h2>
+              <span class="tag">BeautifulSoup + Fast Timeout Fallback</span>
+            </div>
+            <p class="muted">
+              Enter one or more permitted job portal URLs (one per line or comma-separated), or leave blank to scrape
+              both local permitted portal snapshots (<code>mock_job_portal.html</code> &amp; <code>mock_job_portal_cloud.html</code>) in one fast batch.
+            </p>
+            <textarea id="scrape-urls" rows="3" placeholder="Optional permitted portal URLs (one per line) — leave blank to import both local portals"></textarea>
+            <div class="form-actions" style="margin-top:10px;">
+              <button id="btn-scrape-jobs" class="btn btn-primary">Scrape All Portals &amp; Import</button>
+            </div>
+            <div id="scrape-status" class="info-banner hidden"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: MATCHING & PRIORITY QUEUE -->
+      <section id="tab-matching" class="tab-panel">
+        <div class="card">
+          <div class="card-head">
+            <h2>Candidate-Job Matching Engine</h2>
+            <span class="tag">Set Intersection + heapq Max-Heap</span>
+          </div>
+          <div class="match-controls">
+            <label>Select Target Job:
+              <select id="match-job-select"></select>
+            </label>
+            <label class="checkbox-label">
+              <input type="checkbox" id="match-eligible-only" /> Eligible Only (Exp &amp; Edu Filters)
+            </label>
+            <button id="btn-run-match" class="btn btn-primary">Rank Candidates</button>
+          </div>
+          <div id="match-results" class="match-list"></div>
+        </div>
+      </section>
+
+      <!-- TAB 5: FIFO QUEUE, UNDO STACK & REPORTS -->
+      <section id="tab-pipeline" class="tab-panel">
+        <div class="grid-2">
+          <div class="card">
+            <div class="card-head">
+              <h2>HR Screening Queue (FIFO)</h2>
+              <span class="tag">collections.deque</span>
+            </div>
+            <div class="queue-actions">
+              <select id="screen-target-status">
+                <option value="Screening">Move to Screening</option>
+                <option value="Shortlisted">Move to Shortlisted</option>
+                <option value="Interviewing">Move to Interviewing</option>
+              </select>
+              <button id="btn-screen-next" class="btn btn-primary">Dequeue &amp; Screen Next</button>
+            </div>
+            <div id="queue-list" class="stack-list"></div>
+          </div>
+
+          <div class="card">
+            <div class="card-head">
+              <h2>Undo History Stack (LIFO)</h2>
+              <span class="tag">Python list Stack</span>
+            </div>
+            <button id="btn-undo-panel" class="btn btn-ghost full-width">↺ Pop &amp; Undo Latest Change</button>
+            <div id="undo-list" class="stack-list"></div>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>All Applications &amp; Status Management</h2>
+            <span class="tag">Application Tracking</span>
+          </div>
+          <div class="table-wrap">
+            <table>
+              <thead>
+                <tr>
+                  <th>App ID</th><th>Applicant</th><th>Job</th><th>Match Score</th><th>Status</th>
+                </tr>
+              </thead>
+              <tbody id="applications-tbody"></tbody>
+            </table>
+          </div>
+        </div>
+
+        <div class="card">
+          <div class="card-head">
+            <h2>Applicant-wise &amp; Job-wise Reports</h2>
+            <span class="tag">CSV + TXT Export</span>
+          </div>
+          <div class="report-actions">
+            <button id="btn-generate-reports" class="btn btn-primary">Generate Reports Now</button>
+            <a class="btn btn-ghost" href="/api/reports/download/applicant_report.csv" target="_blank">Applicant CSV</a>
+            <a class="btn btn-ghost" href="/api/reports/download/applicant_report.txt" target="_blank">Applicant TXT</a>
+            <a class="btn btn-ghost" href="/api/reports/download/job_report.csv" target="_blank">Job CSV</a>
+            <a class="btn btn-ghost" href="/api/reports/download/job_report.txt" target="_blank">Job TXT</a>
+          </div>
+          <div id="report-preview" class="report-preview"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- Neat Toast Stack -->
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>

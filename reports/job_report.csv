@@ -1,0 +1,13 @@
+job_id,title,company,location,min_education,min_experience,salary_range,required_skills,total_applicants_applied,eligible_candidates,top_candidate
+JOB-101,Python Backend Engineer,AetherCloud Systems,"Bengaluru, India",Bachelor,2.0,700000 - 1100000,Flask; Git; Python; REST API; SQL,2,5,Aarav Sharma (100.0%)
+JOB-102,Data Analytics Specialist,PulseMetrics Analytics,"Hyderabad, India",Bachelor,1.5,800000 - 1250000,Data Visualization; NumPy; Pandas; Python; SQL,1,6,Sneha Kulkarni (100.0%)
+JOB-103,Applied ML Engineer,DeepVector Labs,"Pune, India",Master,3.0,1200000 - 1800000,Machine Learning; NLP; NumPy; Pandas; Python; Scikit-Learn,2,2,Priya Nair (100.0%)
+JOB-104,Frontend Web Developer,NovaGrid Interactive,Remote,Bachelor,1.0,550000 - 900000,CSS; Git; HTML; JavaScript; REST API,1,3,Rohan Verma (100.0%)
+JOB-105,Full Stack Data Developer,PulseMetrics Analytics,"Hyderabad, India",Bachelor,2.0,900000 - 1400000,CSS; Flask; HTML; JavaScript; Pandas; Python; SQL,0,5,Aarav Sharma (70.0%)
+WEB-101,Junior Python Backend Developer,AetherCloud Systems,"Bengaluru, India",Bachelor,1.0,650000 - 950000,Flask; Git; Python; REST API; SQL,0,6,Aarav Sharma (100.0%)
+WEB-102,Data & Skill Analytics Engineer,PulseMetrics Analytics,"Hyderabad, India",Bachelor,2.0,850000 - 1300000,Data Visualization; NumPy; Pandas; Python; SQL,0,5,Sneha Kulkarni (100.0%)
+WEB-103,Machine Learning Associate,DeepVector Labs,"Pune, India",Master,3.0,1100000 - 1650000,Machine Learning; NLP; NumPy; Pandas; Python; Scikit-Learn,0,2,Priya Nair (100.0%)
+WEB-104,Frontend UI & Web Engineer,NovaGrid Interactive,Remote,Bachelor,1.0,550000 - 850000,CSS; Git; HTML; JavaScript; REST API,0,3,Rohan Verma (100.0%)
+CLD-201,Cloud DevOps & Python Engineer,StratosEdge Technologies,"Bengaluru, India",Bachelor,2.0,900000 - 1450000,Docker; Git; Kubernetes; Python; REST API,0,5,Aarav Sharma (86.0%)
+CLD-202,NLP & Talent Intelligence Analyst,LexiCore AI,"Chennai, India",Master,2.5,1000000 - 1550000,NLP; Pandas; Python; SQL; Scikit-Learn,0,3,Priya Nair (100.0%)
+CLD-203,BI & Workforce Reporting Specialist,Quantis Insights,Remote,Bachelor,1.5,700000 - 1050000,Data Visualization; Excel; NumPy; Pandas; SQL,0,5,Sneha Kulkarni (86.0%)

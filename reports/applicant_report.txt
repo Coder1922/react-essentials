@@ -1,0 +1,47 @@
+==============================================================================
+GROUP 7 — APPLICANT-WISE RECRUITMENT & SKILL ANALYTICS REPORT
+Generated: 2026-12-07 00:59:25 | Total Applicants: 7
+==============================================================================
+
+[APP-001] Aarav Sharma (Bachelor, 3.0 yrs)
+  Contact    : aarav.sharma99@gmail.com | +91 98765-43210
+  Expected   : 950,000 | Skills: Docker; Flask; Git; NumPy; Pandas; Python; REST API; SQL
+  Best Match : JOB-101 - Python Backend Engineer (100.0%)
+  Statuses   : JOB-101:Shortlisted
+------------------------------------------------------------------------------
+[APP-002] Priya Nair (Master, 4.0 yrs)
+  Contact    : priya.nair.ml@outlook.com | +91 91234 56789
+  Expected   : 1,500,000 | Skills: Git; Machine Learning; NLP; NumPy; Pandas; Python; SQL; Scikit-Learn
+  Best Match : JOB-103 - Applied ML Engineer (100.0%)
+  Statuses   : JOB-103:Pending
+------------------------------------------------------------------------------
+[APP-003] Rohan Verma (Bachelor, 1.5 yrs)
+  Contact    : rohan.verma_dev@yahoo.com | 9988776655
+  Expected   : 720,000 | Skills: CSS; Git; HTML; JavaScript; Python; REST API
+  Best Match : JOB-104 - Frontend Web Developer (100.0%)
+  Statuses   : JOB-104:Pending
+------------------------------------------------------------------------------
+[APP-004] Sneha Kulkarni (Master, 2.5 yrs)
+  Contact    : sneha.kulkarni@techmail.in | +91 97654-11223
+  Expected   : 1,100,000 | Skills: Data Visualization; Machine Learning; NumPy; Pandas; Python; SQL
+  Best Match : JOB-102 - Data Analytics Specialist (100.0%)
+  Statuses   : JOB-102:Interviewing
+------------------------------------------------------------------------------
+[APP-005] Kabir Mehta (Diploma, 1.0 yrs)
+  Contact    : kabir.mehta@devhub.org | +91 90011 22334
+  Expected   : 500,000 | Skills: CSS; Git; HTML; JavaScript
+  Best Match : JOB-104 - Frontend Web Developer (79.33%)
+  Statuses   : No Applications
+------------------------------------------------------------------------------
+[APP-006] Ananya Iyer (PhD, 5.0 yrs)
+  Contact    : ananya.iyer@cloudworks.co | +91 98450 67890
+  Expected   : 1,700,000 | Skills: Data Visualization; Machine Learning; NLP; NumPy; Pandas; Python; SQL; Scikit-Learn
+  Best Match : JOB-102 - Data Analytics Specialist (100.0%)
+  Statuses   : JOB-103:Pending
+------------------------------------------------------------------------------
+[APP-007] Test User (Bachelor, 2.0 yrs)
+  Contact    : test@mail.com | 9876543210
+  Expected   : 800,000 | Skills: Python; SQL
+  Best Match : JOB-101 - Python Backend Engineer (58.0%)
+  Statuses   : JOB-101:Pending
+------------------------------------------------------------------------------

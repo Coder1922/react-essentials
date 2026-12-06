@@ -1,0 +1,8 @@
+applicant_id,name,email,phone,education,experience_years,expected_salary,skills,best_match_job,best_match_score,applications
+APP-001,Aarav Sharma,aarav.sharma99@gmail.com,+91 98765-43210,Bachelor,3.0,950000,Docker; Flask; Git; NumPy; Pandas; Python; REST API; SQL,JOB-101 - Python Backend Engineer,100.0,JOB-101:Shortlisted
+APP-002,Priya Nair,priya.nair.ml@outlook.com,+91 91234 56789,Master,4.0,1500000,Git; Machine Learning; NLP; NumPy; Pandas; Python; SQL; Scikit-Learn,JOB-103 - Applied ML Engineer,100.0,JOB-103:Pending
+APP-003,Rohan Verma,rohan.verma_dev@yahoo.com,9988776655,Bachelor,1.5,720000,CSS; Git; HTML; JavaScript; Python; REST API,JOB-104 - Frontend Web Developer,100.0,JOB-104:Pending
+APP-004,Sneha Kulkarni,sneha.kulkarni@techmail.in,+91 97654-11223,Master,2.5,1100000,Data Visualization; Machine Learning; NumPy; Pandas; Python; SQL,JOB-102 - Data Analytics Specialist,100.0,JOB-102:Interviewing
+APP-005,Kabir Mehta,kabir.mehta@devhub.org,+91 90011 22334,Diploma,1.0,500000,CSS; Git; HTML; JavaScript,JOB-104 - Frontend Web Developer,79.33,No Applications
+APP-006,Ananya Iyer,ananya.iyer@cloudworks.co,+91 98450 67890,PhD,5.0,1700000,Data Visualization; Machine Learning; NLP; NumPy; Pandas; Python; SQL; Scikit-Learn,JOB-102 - Data Analytics Specialist,100.0,JOB-103:Pending
+APP-007,Test User,test@mail.com,9876543210,Bachelor,2.0,800000,Python; SQL,JOB-101 - Python Backend Engineer,58.0,JOB-101:Pending
