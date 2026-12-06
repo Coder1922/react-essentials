@@ -1,0 +1,14 @@
+Aarav Sharma
+Email: aarav.sharma99@gmail.com
+Phone: +91 98765-43210
+Location: Bengaluru, India
+
+Education: B.Tech in Computer Science & Engineering (Bachelor)
+Experience: 3 years of experience in backend Python development and data pipelines.
+
+Technical Skills:
+Python, Flask, Pandas, NumPy, SQL, REST API, Git, Docker
+
+Summary:
+Software engineer experienced in building Flask APIs, automated ETL scripts using Pandas,
+and relational database integrations for recruitment analytics platforms.

@@ -1,0 +1,14 @@
+Rohan Verma
+Mail: rohan.verma_dev@yahoo.com
+Mobile: 9988776655
+Location: Remote
+
+Education: BCA — Bachelor of Computer Applications
+Experience: 1.5 years experience building responsive web interfaces.
+
+Skills:
+HTML, CSS, JavaScript, Python, REST API, Git, UI Design
+
+Projects:
+Developed static and API-connected web dashboards using vanilla JavaScript, CSS Grid,
+and dark-mode animated components.

@@ -1,0 +1,174 @@
+{
+  "employers": [
+    {
+      "employer_id": "EMP-01",
+      "company_name": "AetherCloud Systems",
+      "industry": "Cloud Infrastructure",
+      "location": "Bengaluru, India",
+      "contact_email": "careers@aethercloud.io"
+    },
+    {
+      "employer_id": "EMP-02",
+      "company_name": "PulseMetrics Analytics",
+      "industry": "Data & BI",
+      "location": "Hyderabad, India",
+      "contact_email": "talent@pulsemetrics.in"
+    },
+    {
+      "employer_id": "EMP-03",
+      "company_name": "DeepVector Labs",
+      "industry": "Artificial Intelligence",
+      "location": "Pune, India",
+      "contact_email": "jobs@deepvector.ai"
+    },
+    {
+      "employer_id": "EMP-04",
+      "company_name": "NovaGrid Interactive",
+      "industry": "Web Platforms",
+      "location": "Remote",
+      "contact_email": "hr@novagrid.dev"
+    }
+  ],
+  "jobs": [
+    {
+      "job_id": "JOB-101",
+      "title": "Python Backend Engineer",
+      "employer_id": "EMP-01",
+      "company_name": "AetherCloud Systems",
+      "required_skills": ["Python", "Flask", "SQL", "REST API", "Git"],
+      "min_experience": 2.0,
+      "min_education": "Bachelor",
+      "salary_min": 700000,
+      "salary_max": 1100000,
+      "location": "Bengaluru, India",
+      "description": "Build scalable REST APIs and microservices using Python, Flask, and SQL."
+    },
+    {
+      "job_id": "JOB-102",
+      "title": "Data Analytics Specialist",
+      "employer_id": "EMP-02",
+      "company_name": "PulseMetrics Analytics",
+      "required_skills": ["Python", "Pandas", "NumPy", "SQL", "Data Visualization"],
+      "min_experience": 1.5,
+      "min_education": "Bachelor",
+      "salary_min": 800000,
+      "salary_max": 1250000,
+      "location": "Hyderabad, India",
+      "description": "Analyze hiring funnels, salary distributions, and skill demand with Pandas and NumPy."
+    },
+    {
+      "job_id": "JOB-103",
+      "title": "Applied ML Engineer",
+      "employer_id": "EMP-03",
+      "company_name": "DeepVector Labs",
+      "required_skills": ["Python", "Machine Learning", "Scikit-Learn", "NumPy", "Pandas", "NLP"],
+      "min_experience": 3.0,
+      "min_education": "Master",
+      "salary_min": 1200000,
+      "salary_max": 1800000,
+      "location": "Pune, India",
+      "description": "Train NLP and ranking models for automated candidate-job matching."
+    },
+    {
+      "job_id": "JOB-104",
+      "title": "Frontend Web Developer",
+      "employer_id": "EMP-04",
+      "company_name": "NovaGrid Interactive",
+      "required_skills": ["HTML", "CSS", "JavaScript", "REST API", "Git"],
+      "min_experience": 1.0,
+      "min_education": "Bachelor",
+      "salary_min": 550000,
+      "salary_max": 900000,
+      "location": "Remote",
+      "description": "Design animated, responsive web dashboards using HTML, CSS, and JavaScript."
+    },
+    {
+      "job_id": "JOB-105",
+      "title": "Full Stack Data Developer",
+      "employer_id": "EMP-02",
+      "company_name": "PulseMetrics Analytics",
+      "required_skills": ["Python", "Flask", "Pandas", "HTML", "CSS", "JavaScript", "SQL"],
+      "min_experience": 2.0,
+      "min_education": "Bachelor",
+      "salary_min": 900000,
+      "salary_max": 1400000,
+      "location": "Hyderabad, India",
+      "description": "Combine Python data processing with interactive web dashboards."
+    }
+  ],
+  "applicants": [
+    {
+      "applicant_id": "APP-001",
+      "name": "Aarav Sharma",
+      "email": "aarav.sharma99@gmail.com",
+      "phone": "+91 98765-43210",
+      "education": "Bachelor",
+      "skills": ["Python", "Flask", "Pandas", "NumPy", "SQL", "REST API", "Git", "Docker"],
+      "experience_years": 3.0,
+      "expected_salary": 950000,
+      "location": "Bengaluru, India"
+    },
+    {
+      "applicant_id": "APP-002",
+      "name": "Priya Nair",
+      "email": "priya.nair.ml@outlook.com",
+      "phone": "+91 91234 56789",
+      "education": "Master",
+      "skills": ["Python", "Machine Learning", "Scikit-Learn", "Pandas", "NumPy", "NLP", "SQL", "Git"],
+      "experience_years": 4.0,
+      "expected_salary": 1500000,
+      "location": "Pune, India"
+    },
+    {
+      "applicant_id": "APP-003",
+      "name": "Rohan Verma",
+      "email": "rohan.verma_dev@yahoo.com",
+      "phone": "9988776655",
+      "education": "Bachelor",
+      "skills": ["HTML", "CSS", "JavaScript", "Python", "REST API", "Git"],
+      "experience_years": 1.5,
+      "expected_salary": 720000,
+      "location": "Remote"
+    },
+    {
+      "applicant_id": "APP-004",
+      "name": "Sneha Kulkarni",
+      "email": "sneha.kulkarni@techmail.in",
+      "phone": "+91 97654-11223",
+      "education": "Master",
+      "skills": ["Python", "Pandas", "NumPy", "SQL", "Data Visualization", "Machine Learning"],
+      "experience_years": 2.5,
+      "expected_salary": 1100000,
+      "location": "Hyderabad, India"
+    },
+    {
+      "applicant_id": "APP-005",
+      "name": "Kabir Mehta",
+      "email": "kabir.mehta@devhub.org",
+      "phone": "+91 90011 22334",
+      "education": "Diploma",
+      "skills": ["HTML", "CSS", "JavaScript", "Git"],
+      "experience_years": 1.0,
+      "expected_salary": 500000,
+      "location": "Mumbai, India"
+    },
+    {
+      "applicant_id": "APP-006",
+      "name": "Ananya Iyer",
+      "email": "ananya.iyer@cloudworks.co",
+      "phone": "+91 98450 67890",
+      "education": "PhD",
+      "skills": ["Python", "Machine Learning", "Scikit-Learn", "NumPy", "Pandas", "NLP", "Data Visualization", "SQL"],
+      "experience_years": 5.0,
+      "expected_salary": 1700000,
+      "location": "Bengaluru, India"
+    }
+  ],
+  "applications": [
+    {"application_id": "APL-001", "applicant_id": "APP-001", "job_id": "JOB-101", "status": "Shortlisted"},
+    {"application_id": "APL-002", "applicant_id": "APP-002", "job_id": "JOB-103", "status": "Pending"},
+    {"application_id": "APL-003", "applicant_id": "APP-003", "job_id": "JOB-104", "status": "Pending"},
+    {"application_id": "APL-004", "applicant_id": "APP-004", "job_id": "JOB-102", "status": "Interviewing"},
+    {"application_id": "APL-005", "applicant_id": "APP-006", "job_id": "JOB-103", "status": "Pending"}
+  ]
+}

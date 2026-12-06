@@ -1,0 +1,13 @@
+Priya Nair
+Contact: priya.nair.ml@outlook.com | +91 91234 56789
+City: Pune, India
+
+Academic Qualification: M.Tech in Data Science (Master)
+Work History: 4 years of professional experience in NLP and predictive modeling.
+
+Core Skills:
+Python, Machine Learning, Scikit-Learn, Pandas, NumPy, NLP, SQL, Git
+
+Highlights:
+Designed skill-extraction pipelines with regular expressions, trained candidate-scoring
+models using Scikit-Learn, and published workforce demand analytics dashboards.
