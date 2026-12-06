@@ -25,13 +25,18 @@ Job and Skill Analytics System/
 │   └── app.js             # Frontend controller connecting to Python REST API
 ├── data/
 │   ├── seed_data.json     # Seed employers, jobs, applicants, and applications
-│   ├── mock_job_portal.html # Local HTML snapshot fallback for BeautifulSoup
+│   ├── mock_job_portal.html       # Local HTML snapshot 1 for BeautifulSoup
+│   ├── mock_job_portal_cloud.html # Local HTML snapshot 2 for BeautifulSoup
 │   └── resumes/           # Sample .txt resumes for Regex testing
 ├── reports/               # Generated applicant_report.{csv,txt} and job_report.{csv,txt}
 ├── docs/
-│   └── PROJECT_REPORT.md  # Rubric-aligned project report & viva guide
+│   ├── PROJECT_REPORT.md                        # Markdown project report
+│   ├── Group7_CA5_Project_Report.docx           # 8-page B&W traditional project report
+│   ├── Group7_CA5_Presentation.pptx             # 11-slide light-theme presentation
+│   ├── Group7_Presentation_Script_and_Viva_Guide.docx # Speaker script & viva Q&A (Word)
+│   └── Group7_Presentation_Script_and_Viva_Guide.pdf  # Speaker script & viva Q&A (PDF)
 ├── tests/
-│   └── test_system.py     # Pytest suite covering all modules & API routes
+│   └── test_system.py     # unittest suite covering all modules & API routes
 └── requirements.txt
 ```
 
