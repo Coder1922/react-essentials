@@ -10,15 +10,15 @@ A modular Python & static dark-themed web application built for **CA5: Mini Proj
 Job and Skill Analytics System/
 ├── src/
 │   ├── __init__.py
-│   ├── models.py          # Member 1: OOP entities (Applicant, JobVacancy, Employer, Application)
-│   ├── data_structures.py # Member 1: HashRegistry, ScreeningQueue (deque), CandidatePriorityQueue (heapq), ActionHistoryStack (list)
-│   ├── parser_scraper.py  # Member 2: Regex resume parser (re) & BeautifulSoup job scraper with local fallback
-│   ├── matcher.py         # Member 3: Set-intersection matching + experience/education filters
-│   ├── analytics.py       # Member 4: Pandas DataFrames & NumPy salary/skill/ratio statistics
-│   ├── reports.py         # Member 4: Applicant-wise & Job-wise CSV + formatted TXT exports
-│   ├── system.py          # Unified RecruitmentSystem facade
-│   ├── main.py            # Member 3: Menu-driven terminal CLI
-│   └── app.py             # Lightweight Flask REST API + static UI server
+│   ├── models.py          # Parwez: OOP entities (Applicant, JobVacancy, Employer, Application)
+│   ├── data_structures.py # Parwez: HashRegistry, ScreeningQueue (deque), CandidatePriorityQueue (heapq), ActionHistoryStack (list)
+│   ├── parser_scraper.py  # Ronit: Regex resume parser (re) & BeautifulSoup multi-portal scraper
+│   ├── matcher.py         # Vivan: Set-intersection matching + experience/education filters
+│   ├── analytics.py       # Abhishek: Pandas DataFrames & NumPy salary/skill/ratio statistics
+│   ├── reports.py         # Abhishek: Applicant-wise & Job-wise CSV + formatted TXT exports
+│   ├── system.py          # Rishik: Unified RecruitmentSystem integration facade
+│   ├── main.py            # Vivan: Menu-driven terminal CLI
+│   └── app.py             # Vivan: Lightweight Flask REST API + static UI server
 ├── web/
 │   ├── index.html         # Navy-dark animated dashboard UI
 │   ├── styles.css         # Responsive navy/dark styling & subtle animations
@@ -67,11 +67,12 @@ Job and Skill Analytics System/
 
 ---
 
-## Team Division (Group 7)
+## Team Division (Group 7 — 5 Members)
 
-| Member | Assigned Modules | Key Viva Topics |
+| Member | Assigned Modules & Files | Key Viva Topics |
 | --- | --- | --- |
-| **Member 1** | `src/models.py`, `src/data_structures.py` | OOP encapsulation, `set` skills, Hash Map $O(1)$ lookup, `deque` FIFO Queue, `heapq` Max-Heap, `list` LIFO Undo Stack |
-| **Member 2** | `src/parser_scraper.py` | Regex extraction (`re`), edge cases, `BeautifulSoup` parsing & offline HTML fallback |
-| **Member 3** | `src/matcher.py`, `src/main.py`, `src/app.py` | Weighted set-intersection matching, eligibility thresholds, CLI & Web API integration |
-| **Member 4** | `src/analytics.py`, `src/reports.py` | Pandas DataFrame aggregations, NumPy mean/median/std salary stats, CSV & TXT reporting |
+| **Member 1 (Rishik)** | `src/system.py`, `data/`, `docs/` | Layered system architecture, `RecruitmentSystem` integration facade, sample datasets & project documentation |
+| **Member 2 (Parwez)** | `src/models.py`, `src/data_structures.py` | OOP encapsulation, `set` skills, Hash Map $O(1)$ lookup, `deque` FIFO Queue, `heapq` Max-Heap, `list` LIFO Undo Stack |
+| **Member 3 (Ronit)** | `src/parser_scraper.py`, `data/mock_job_portal*.html` | Regex extraction (`re`), edge cases, `BeautifulSoup` multi-portal parsing & offline HTML fallback |
+| **Member 4 (Vivan)** | `src/matcher.py`, `src/main.py`, `src/app.py`, `web/` | Weighted set-intersection matching, eligibility thresholds, CLI, Flask REST API & responsive Web UI |
+| **Member 5 (Abhishek)** | `src/analytics.py`, `src/reports.py`, `tests/test_system.py` | Pandas DataFrame aggregations, NumPy mean/median/std salary stats, CSV/TXT reporting & automated testing |
